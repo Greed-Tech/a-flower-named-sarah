@@ -9,6 +9,7 @@
     "build:single": "vite build --mode single --outDir dist-single",
     "preview": "vite preview",
     "fonts": "python3 tools/build_fonts.py"
+    "deploy": "gh-pages-d dist"
   },
   "keywords": [],
   "author": "",
